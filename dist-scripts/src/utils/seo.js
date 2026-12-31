@@ -6,7 +6,6 @@ const DEFAULT_IMAGE = '/images/summit-software-og.jpg';
 const COMPANY_NAME = 'Summit Software Works';
 const DEFAULT_DESCRIPTION = 'Expert Denver-based software development specializing in professional website design, custom web applications, Web3/blockchain solutions (dapps, smart contracts), AI integration, browser extensions, and legacy application troubleshooting. We build high-performance, scalable software.';
 const DEFAULT_KEYWORDS = 'Denver web development, custom software development Colorado, professional website design Denver, React developers Denver, TypeScript experts, Web3 development Colorado, blockchain development Denver, smart contract audit, dapps development, AI integration services, browser extension development, legacy system modernization, SEO optimization services Denver, software agency Colorado';
-const PHONE_NUMBER = "+1-303-918-2290";
 const EMAIL = "contact@summitsoftwareworks.com";
 const LOCATION = {
     region: 'US-CO',
@@ -25,7 +24,6 @@ const ORGANIZATION_SCHEMA_BASE = {
     url: exports.BASE_URL,
     logo: `${exports.BASE_URL}/logo192.png`,
     description: DEFAULT_DESCRIPTION,
-    telephone: PHONE_NUMBER,
     email: EMAIL,
     address: {
         "@type": "PostalAddress",
@@ -60,7 +58,6 @@ const ORGANIZATION_SCHEMA_BASE = {
     ],
     contactPoint: {
         "@type": "ContactPoint",
-        telephone: PHONE_NUMBER,
         contactType: "customer service",
         email: EMAIL,
         areaServed: LOCATION.country,
