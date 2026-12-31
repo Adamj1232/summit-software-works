@@ -101,8 +101,7 @@ We'll contact you within 24 hours to discuss your project.
 
 Best regards,
 The Summit Software Works Team
-contact@summitsoftwareworks.com
-(303) 918-2290`
+contact@summitsoftwareworks.com`
                 }
               );
             } catch (autoResponseError) {
@@ -117,7 +116,7 @@ contact@summitsoftwareworks.com
       }
     } catch (error) {
       console.error('Error submitting form:', error);
-      setError('There was an error submitting your request. Please email us directly at contact@summitsoftwareworks.com or call (303) 918-2290');
+      setError('There was an error submitting your request. Please email us directly at contact@summitsoftwareworks.com');
     } finally {
       setIsSubmitting(false);
     }
@@ -864,7 +863,7 @@ contact@summitsoftwareworks.com
                 </div>
 
                 <p className="text-sm text-gray-500 dark:text-mountain-400 mt-8">
-                  Questions? Call us at <a href="tel:+13039182290" className="text-blue-600 dark:text-blue-400 hover:underline">(303) 918-2290</a> or email 
+                  Questions? Email us at
                   <a href="mailto:contact@summitsoftwareworks.com" className="text-blue-600 dark:text-blue-400 hover:underline ml-1">contact@summitsoftwareworks.com</a>
                 </p>
               </motion.div>

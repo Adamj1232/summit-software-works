@@ -86,12 +86,11 @@ Your Project Details:
 
 💡 While you wait, feel free to check out our FREE website offer at https://summitsoftwareworks.com/free-website
 
-Questions? Reply to this email or call us at (303) 918-2290.
+Questions? Reply to this email at contact@summitsoftwareworks.com.
 
 Best regards,
 The Summit Software Works Team
 contact@summitsoftwareworks.com
-(303) 918-2290
 
 P.S. Follow us for tips and insights: https://summitsoftwareworks.com`
               };
@@ -113,7 +112,7 @@ P.S. Follow us for tips and insights: https://summitsoftwareworks.com`
       }
     } catch (error) {
       console.error('Error submitting form:', error);
-      setError('There was an error sending your message. Please try again or email us directly at contact@summitsoftwareworks.com or call (303) 918-2290');
+      setError('There was an error sending your message. Please try again or email us directly at contact@summitsoftwareworks.com');
     } finally {
       setIsSubmitting(false);
     }

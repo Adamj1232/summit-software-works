@@ -42,7 +42,7 @@
     "start": "BROWSER=none react-scripts start",
     "dev": "BROWSER=none react-scripts start",
     "build:scripts": "tsc -p tsconfig.scripts.json",
-    "build": "npm run build:scripts && react-scripts build",
+    "build": "npm run build:scripts && node scripts/build-production.js",
     "postbuild": "node dist-scripts/scripts/generate-sitemap.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
